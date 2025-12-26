@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+    background-color: #050521 ;
+}
+img{
+    width: 100%;
+    height: 100%;
+}
+body{
+    font-size: 1rem;
+    overflow-x: hidden;
+}
+.Nav-bar{
+    text-align: center;
+    display: flex;
+    padding: 1.5rem;
+    gap: 2rem;
+    position: fixed;
+    z-index: 1;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background-color: white;
+}
+.Nav{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+   
+    
+}
+.Nav-bar a ,.btn a{
+    color: white;
+    text-decoration: none;
+    background-color: #232732;
+    padding: 0.5rem 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow:#232732 1px 2px 20px 0px;
+
+}
+.btn a{
+    margin: 10px;
+}
+.btn{
+    display: flex;
+    flex-direction: row;
+}
+.Nav-bar a:hover{
+    color: orangered;
+    transform: scale(1.2) translateZ(1rem);
+}
+.btn a:hover{
+    color: orangered;
+    transform: scale(1.1) translateZ(1rem);
+}
+.Home{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+    padding: 6rem 11rem 0rem 11rem;
+    animation: fadein 3s ease-in-out;
+
+}
+.Condeinar{
+    padding: 25px 9%;
+}
+.Home-img img{
+    border: 2px solid ;
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+    box-shadow:white 0px 0px 10px 0px;   
+}
+.Home-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+}
+.About{
+    padding: 4rem 0rem 0rem 0rem;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+    
+    
+}
+@keyframes fadein {
+  0%   { opacity: 0; transform: scale(0.9);}
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes animation{
+   100%{transition: 0; transform: scale(0.9);}
+    0%{transition: 1; transform: scale(1);}
+}
+@keyframes right{
+    0% ,100%{transform: translate(0)}
+    50%{transform: translate(-1rem)}
+}
+@keyframes left-animation{
+    0%,100%{transform: translateY(0)}
+    50%{transform: translate(0.9rem)}
+}
+.Projects{
+     padding: 6rem 0rem 0rem 0rem ;
+}
+.About-img img{
+    width: 400px;
+    height: auto;
+    opacity: 70%;
+    border-radius: 0.5rem;
+    box-shadow: skyblue 0px 1px 20px 1px;   
+    animation: left-animation 3s ease-in-out;
+}
+.About-text{
+    padding: 2rem;
+    line-height: 1.8rem;
+    animation: right 3s ease-in-out;
+}
+.Projects-1 img{
+    width: 300px;
+    height: 300px;
+    border-radius: 0.5rem;
+    box-shadow: 0px 0px 10px 0px;
+}
+.Projects-1{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin: 1rem;
+}
+.Projects-1text{
+    line-height: 2rem;
+}
+.Skills img{
+    width: 6%;
+    border-radius: 5%;
+}
+.Skills-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+.progress{
+    width: 100%;
+}
+.progress-bar{
+    background-color: skyblue;
+    animation-fill-mode: forwards;
+    width: 0;
+}
+@keyframes fill{
+    from{width: 0;}
+    to{width: 95%;}
+}
+.html{
+    animation: fil 3s;
+}
+.Skills{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap:1rem;
+}
+#Skill{
+    padding: 1rem;
+    border-radius: 1rem;
+    box-shadow: #232732 0rem 0rem 1.5rem 0rem;
+}
+.Skill-main{
+    padding-top: 4rem;
+}
+.Experience{
+    border-radius: 0.5rem;
+    box-shadow: 0rem 0rem 0rem 0rem white;
+}
